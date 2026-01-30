@@ -1,0 +1,12 @@
+{
+    "name": "eraasoft-331/pms",
+    "type": "mit",
+    "license": "mit",
+    "autoload": {
+        "psr-4": {
+            "Eraasoft331\\Pms\\": "App/"
+        }
+    },
+    "minimum-stability": "stable",
+    "require": {}
+}
